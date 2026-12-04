@@ -1,0 +1,66 @@
+{
+ "id": "w296",
+ "repo": "mugo",
+ "repository": "https://github.com/boku-kai/mugo",
+ "title": "夢語",
+ "writer": "沢庵宗彭",
+ "script": "",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A2%E8%AA%9E_by_Takuan_Soho_(Nomura_Art_Museum).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%A4%A2%E8%AA%9E_by_Takuan_Soho_%28Nomura_Art_Museum%29.jpg",
+   "width": 4967,
+   "height": 2149,
+   "license": "Public domain",
+   "artist": "Takuan Sōhō",
+   "credit": "https://www.google.com/culturalinstitute/asset-viewer/calligraphy-of-words-in-the-dream/CgGcpKH36TR26A",
+   "description": "Calligraphic 夢語 by Takuan Soho, Nomura Art Museum, Kyoto, Kyoto, Japan",
+   "date": "1624"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w296",
+   "title": "夢語 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A2%E8%AA%9E_by_Takuan_Soho_(Nomura_Art_Museum).jpg",
+   "credit": "Wikimedia Commons 「夢語 by Takuan Soho (Nomura Art Museum).jpg」 Takuan Sōhō / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w296/images/001.jpg",
+     "thumb": "books/cm-w296/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4967,
+     "height": 2149,
+     "rect": [
+      1753,
+      35,
+      3040,
+      2106
+     ]
+    },
+    {
+     "file": "books/cm-w296/images/001.jpg",
+     "thumb": "books/cm-w296/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4967,
+     "height": 2149,
+     "rect": [
+      60,
+      480,
+      1700,
+      1260
+     ]
+    }
+   ]
+  }
+ ]
+}
